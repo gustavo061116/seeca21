@@ -1,0 +1,7 @@
+[build]
+  command = "pnpm install && pnpm run build && pnpm run export"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "18"
+  PNPM_VERSION = "8.6.0"
